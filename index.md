@@ -26,7 +26,7 @@
 - Trámites administrativos.
   - [Web FIC: Información administrativa - Estudos de Grao](https://fic.udc.es/gl/estudos-de-grao).
 
-  ## Reunión 15-12-2026
+## Reunión 15-12-2026
 
 - Estudios de Máster.
 
